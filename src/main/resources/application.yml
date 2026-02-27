@@ -1,10 +1,10 @@
 server:
-  port: 8080 # Porta onde a API irá rodar
+  port: 8080 # Porta onde a API ir? rodar
 
 spring:
   mvc:
     servlet:
-      path: /apiclient # Prefixo padrão para todos os controllers REST
+      path: /apiclient # Prefixo padr?o para todos os controllers REST
 
 user:
   api:
