@@ -1,0 +1,11 @@
+server:
+  port: 8080 # Porta onde a API irá rodar
+
+spring:
+  mvc:
+    servlet:
+      path: /apiclient # Prefixo padrão para todos os controllers REST
+
+user:
+  api:
+    url: http://localhost:8081
